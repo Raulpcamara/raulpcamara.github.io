@@ -1,2 +1,1 @@
-# Troque pub-XXXXXXXXXXXXXXXX pelo seu ID de editor do AdSense e apague esta linha
-google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-8428391155912036, DIRECT, f08c47fec0942fa0
